@@ -9,7 +9,7 @@
 
 	//Install Node.js feature in Dev Container
 	"features": {
-		"ghcr.io/devcontainers/features/node:1": {
+		"ghcr.io/devcontainers/features/node:2": {
 			"version": "22"
 		}
 	},
